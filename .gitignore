@@ -15,10 +15,15 @@ adsp-tubes/
 # VS Code
 .vscode/
 
-# Temporary files
+# Temporary files & MS Word locks
 *.log
+*.tmp
+~$*.docx
 .DS_Store
 Thumbs.db
 
+# Archives & large raw external folders
+*.zip
+*.7z*
 /Batas Wilayah/
 /referensi/
